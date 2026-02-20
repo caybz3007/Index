@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Dog Barking</title>
+</head>
+<body>
+<script>
+  // Create an audio element and set it to loop
+  const audio = new Audio('https://www.soundjay.com/animal/dog-bark-1.mp3');
+  audio.loop = true;
+  audio.play();
+
+  // Listen for the Backspace key press
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Backspace') {
+      audio.pause();
+      alert('Barking stopped!');
+    }
+  });
+</script>
+</body>
+</html>
